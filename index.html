@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ink-loader" id="loader"><b>忍</b></div>
+<div class="dot" id="dot"></div>
+
+<header class="nav">
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#project">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="kanji" id="kanji" aria-hidden="true">忍</div>
+  <div class="hero-text">
+    <p class="eyebrow">Student developer</p>
+    <h1 id="name" aria-label="rose">Rose Mary Cagbas</h1>
+    <p class="roll">I make <span class="slot"><span id="slot">websites</span></span></p>
+    <a href="#project" class="btn magnetic">Play my project</a>
+  </div>
+  <div class="arch-wrap">
+    <div class="sun"></div>
+    <div class="arch">
+      <img src="cagbas.jpg" alt="Portrait of Your Name" id="photo">
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div><span>I'm 2nd-Year BSIT Student at University of Northwestern Mindanao&nbsp;</span><span>This is for final exam only&nbsp;</span></div></div>
+
+<section id="about">
+  <h2 class="title"><i>01</i> About me</h2>
+  <p class="about-text">I'm a student developer who loves turning ideas into things people can click, play and enjoy. This is for Final Exam only</p>
+  <h3 class="sub-title">Skills</h3>
+  <div class="rings">
+    <div class="ring" data-level="65"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="fill" cx="50" cy="50" r="45"/></svg><b>0%</b><span>HTML</span></div>
+    <div class="ring" data-level="85"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="fill" cx="50" cy="50" r="45"/></svg><b>0%</b><span>CSS</span></div>
+    <div class="ring" data-level="75"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="fill" cx="50" cy="50" r="45"/></svg><b>0%</b><span>JavaScript</span></div>
+  </div>
+</section>
+
+<section id="project">
+  <h2 class="title"><i>02</i> Project</h2>
+  <div class="dojo reveal">
+    <h3>Shinobi Duel</h3>
+    <p class="sub">Rock paper scissors in the dojo. Win 5 rounds to earn the seal.</p>
+    <input id="username" class="username" maxlength="12" placeholder="Your ninja name" autocomplete="off" aria-label="Your ninja name">
+    <div class="duel">
+      <div class="side" id="pBox"><small id="pName">You</small><div class="card" id="pCard"><div class="face back">?</div><div class="face front" id="pFace">?</div></div><div class="hp" id="pHp"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="vs" id="vs">対</div>
+      <div class="side" id="cBox"><small>Rival</small><div class="card" id="cCard"><div class="face back">?</div><div class="face front" id="cFace">?</div></div><div class="hp" id="cHp"><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <p class="result" id="result">Choose your technique</p>
+    <div class="choices">
+      <button data-move="rock"><b>拳</b>Fist</button>
+      <button data-move="paper"><b>巻</b>Scroll</button>
+      <button data-move="scissors"><b>刃</b>Blade</button>
+    </div>
+    <button class="link" id="reset">Restart duel</button>
+    <div class="stamp" id="stamp"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title"><i>03</i> Contact</h2>
+  <div class="contact-grid">
+    <form id="form" class="form reveal">
+      <input id="fname" placeholder="Your name" required>
+      <input id="email" type="email" placeholder="Your email" required>
+      <textarea id="msg" rows="4" placeholder="Your message" required></textarea>
+      <button class="btn magnetic" type="submit">Send message</button>
+      <p id="note" class="note"></p>
+    </form>
+    <div class="socials reveal">
+      <p>Find me online</p>
+      
+      <a href="https://github.com/maryrosecagbas" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg><span>github.com/maryrosecagbas</span></a>
+      <a href="https://instagram.com/acceptthis_rose" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg><span>acceptthis_rose</span></a>
+      
+    </div>
+  </div>
+</section>
+</main>
+<footer>Made by: Rosemaryjoy Cagbas</footer>
+<script src="script.js"></script>
+</body>
+</html>
